@@ -94,6 +94,8 @@ body {
 }
 h2{
   test-align: center;
+  margin-left: auto;
+  margin-right: auto;
 }
 button {
   background-color: #1a1a1a; /* Original background */
